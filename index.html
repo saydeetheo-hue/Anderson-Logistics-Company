@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--nav-->
+    <nav class="nav-bar">
+        <div class="container nav-flex">
+            <div class="logo"><span class="logo-icon"></span>Anderson <small>Logistics</small></div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                 <a href="#services">Services</a>
+                 <a href="#solution">Solution</a>
+                  <a href="#tracking">Tracking</a>
+                   <a href="#about">About</a>
+            </div>
+            <a href="#quote" class="btn btn-orange">Get Quote</a>
+            <button class="menu-toggle" id="menu-Toggle">dd</button>
+        </div>
+    </nav>
+    <!--hero-->
+    <section class="hero">
+        <div class="container hero-grid">
+         <div>
+            <div class="badge">Now shipping to 120+ countries</div>
+            <h1>Global Logistics That Moves Your <span>Business Forward</span></h1>
+            <p>End-to-end freight,warehousing & last-miles solutions trusted by 2,500+ businesses
+                worldwide.Fast, transportion,and always on time.
+            </p>
+            <div class="hero-stats">
+                <div><b>15k</b><span>Deliveries</span></div>
+                <div><b>98.5%</b><span>On-Time</span></div>
+                <div><b>24/7</b><span>Support</span></div>
+            </div>
+         </div>
+         <div class="hero-card-wrap">
+            <div class="hero-img"></div>
+            <div class="floating-card"></div>
+            <div class="dot"></div>
+            <div>
+                <b>Shipment #AND-7842-9201</b>
+                <P>Arriving in 2 hours.Accra Hub</P>
+                <div class="progress"><div class="progress-bar"></div></div>
+            </div>
+
+         </div>
+        </div>
+
+    </section>
+   <!--tracking-->
+
+   <section id="tracking" class="section-light">
+    <div class="container">
+        <h2 class="center">Track Your Shipment in Real-Time</h2>
+
+        <div class="track-box">
+            <input id="trackInput" placeholder="Enter Tracking ID e.g AND-7842-9201">
+            <button id="trackBtn" class="btn btn-orange">Track Now</button>
+            </div>
+            <div>
+                <div id="trackResult" class="track-result hidden">
+                    <div class="timeline">
+                        <div class="t-item done"><span></span>Order Dispatched - Lagos ,NG</div>
+                        <div class="t-item done"><span></span>In Transit - Tema Port,GH</div>
+                        <div class="t-item active"><span></span>Out for Delivery - Accra Hub</div>
+                        <div class="t-item"><span>o</span>Delivered</div>
+                    </div>
+                  <p id="trackMsg"></p>
+                </div>
+        </div>
+    </div>
+   </section>
+   <!--services-->
+
+   <section id="services" class="section">
+    <div class="container">
+        <div class="section-head">
+            <h2>Our Logistics Services</h2>
+            <p>Flexible solutions tailored to your supply chain</p>
+        </div>
+       <div class="grid-3">
+        <div class="card"><div class="icon"></div><h3>Road Freight</h3><p>Fast domestic & cross-border trucking with GPS tracking and temperature control.</p></div>
+        <div class="card"><div class="icon"></div><h3>Ocean Freight</h3><p>Cost-effective FCL & LCL shipping across 120+ global ports.</p></div>
+        <div class="card"><div class="icon"></div><h3>Air Freight</h3><p>Express air cargo for urgent, high-value shipments worldwide.</p></div>
+        <div class="card"><div class="icon"></div><h3>Warehousing</h3><p>Secure, bonded warehouses inventory management and fulfillment</p></div>
+        <div class="card"><div class="icon"></div><h3>Last Mile Delivery</h3><p>Same-day delivery network across major cities in Ghana & West Africa</p></div>
+        <div class="card"><div class="icon"></div><h3>Supply Chain</h3><p>End-to-end optimization,customs brokerage & consulting.</p></div>
+
+       </div>
+    </div>
+
+   </section>
+
+   <!--Quote calculation-->
+   <section id="quote" class="section-dark">
+    <div class="container grid-2">
+        <div>
+            <h2>Get Instant Freight Quote</h2>
+            <p>Calculate your shipping cost in seconds. No hidden fees</p>
+            <ul class="checklist">
+                <li>Transparent pricing</li>
+                <li> Instant conformation</li>
+                <li>Insurance included</li>
+
+            </ul>
+        </div>
+        <div class="quote-box">
+            <label>Freight Type</label>
+            <select id="fType">
+                <option value="1.2">Road Freight</option>
+                <option value="0.8">Sea Freight</option>
+                <option value="3.5">Air Freight</option>
+            </select>
+            <label>Distance(km) <span id="distVal">500</span></label>
+            <input type="range" id="dist" min="50" max="5000" value="500"/>
+            <label>Weight (kg) <span id="WeightVal">100</span></label>
+            <input type="range" id="Weight" min="10" max="10000" value="100">
+            <div class="price">Estimated: <b id="price">$760</b></div>
+            <button class="btn btn-orange full">Request Booking</button>
+
+        </div>
+
+    </div>
+
+   </section>
+
+   <!--contact-->
+   <section id="contact" class="section-light">
+    <div class="container grid-2">
+     <div>
+        <h2>Let's Move Your Cargo</h2>
+        <p>Spintex Road, Accra,Ghana <br>+233 20 343 5200 <br></p>
+     </div>
+     <form class="contact-form" onsubmit="return false">
+        <input type="text" placeholder="Full Name" required/>
+        <input type="email" placeholder="Email" required/>
+        <textarea placeholder="How can we help"></textarea>
+        <button class="btn btn-orange full" id="sendBtn">Send Message</button>
+     </form>
+    </div>
+
+   </section>
+   <footer>2026 Anderson Logistics Company.All right reserved.</footer>
+     <script>
+        // Mobile menu (simple)
+document.getElementById('menuToggle')?.addEventListener('click',()=>{
+  document.querySelector('.nav-links').style.display = 
+    document.querySelector('.nav-links').style.display === 'flex' ? 'none' : 'flex';
+});
+
+// Tracker logic
+document.getElementById('trackBtn').addEventListener('click',()=>{
+  const val = document.getElementById('trackInput').value.trim();
+  const result = document.getElementById('trackResult');
+  const msg = document.getElementById('trackMsg');
+  if(!val){ alert('Enter a tracking ID e.g. AND-7842-9201'); return; }
+  result.classList.remove('hidden');
+  msg.textContent = `Tracking ${val}: Currently at Accra Hub. Estimated delivery today by 4:30 PM.`;
+  result.scrollIntoView({behavior:'smooth'});
+});
+
+// Quote calculator
+const fType = document.getElementById('fType');
+const dist = document.getElementById('dist');
+const weight = document.getElementById('weight');
+const priceEl = document.getElementById('price');
+function calc(){
+  const d = parseInt(dist.value);
+  const w = parseInt(weight.value);
+  const rate = parseFloat(fType.value);
+  const price = Math.round((d*0.3 + w*rate) + 150);
+  document.getElementById('distVal').textContent = d + ' km';
+  document.getElementById('weightVal').textContent = w + ' kg';
+  priceEl.textContent = '$' + price.toLocaleString();
+}
+[fType, dist, weight].forEach(el=>el.addEventListener('input',calc));
+calc();
+
+// Contact fake send
+document.getElementById('sendBtn').addEventListener('click',()=>{
+  const btn = document.getElementById('sendBtn');
+  btn.textContent = 'Message Sent ✓';
+  btn.style.background = '#16a34a';
+  setTimeout(()=>{btn.textContent='Send Message'; btn.style.background='';},2000);
+});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'});
+  });
+});
+     </script>
+</body>
+</html>
